@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PaCEmaker</title>
+<meta name="claude:search" content="Product sheet page for PaCEmaker, a video and save unit for the PC Engine: HDMI and analog RGB from the expansion port, plus backup RAM. Shows photos on two consoles, features and a specification table. Blue header with a pulse logo.">
+<meta name="description" content="HDMI and RGB built from the PC Engine's own pixels, plus save memory that needs no battery.">
+<style>
+:root{color-scheme:light dark;--blue:#1d3596;--h:light-dark(#1d3596,#a9b9ff);--soft:light-dark(#eef1fb,#1c2340);--red:#e0432b;--bg:light-dark(#fff,#12141c);--ink:light-dark(#1b1d24,#eceef5);--mut:light-dark(#5b6070,#a9afc0);--rule:light-dark(#dde1ea,#343a4e)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Inter,"Liberation Sans",system-ui,sans-serif;overflow-x:clip}
+img,svg{max-width:100%;display:block}p{margin:0}a{color:var(--h)}
+.band,.body1,.photos,.specs,.boxrow,footer{padding-inline:max(20px,calc((100% - 1080px)/2))}
+.band{background:var(--blue);color:#fff;padding-block:48px 36px;border-bottom:5px solid var(--red)}
+.kicker{font-size:15px;opacity:.85;margin-bottom:14px}
+h1{display:flex;align-items:flex-end;gap:16px;margin:0;font-size:clamp(38px,9vw,64px);line-height:1;font-weight:800}
+h1 .ce{color:#ffb4a6}.mark{width:clamp(56px,13vw,96px);flex:none;overflow:visible;margin-bottom:.1em}
+.mark polyline{fill:none;stroke:currentColor;stroke-width:.316;stroke-linecap:round;stroke-linejoin:round}
+.tagline{font-size:clamp(18px,2.6vw,22px);line-height:1.4;margin-top:18px;max-width:34em}
+.band .pdf{display:inline-block;margin-top:22px;padding:11px 18px;border-radius:6px;background:#fff;color:#1d3596;font-weight:600;text-decoration:none}
+.hero{width:100%;height:clamp(260px,46vw,560px);object-fit:cover;object-position:50% 52%}
+.body1{padding-block:44px 12px}.intro{font-size:19px;max-width:42em;margin-bottom:36px}
+.features,.photos,.boxrow{display:grid;gap:30px 44px;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr))}
+h3{font-size:19px;line-height:1.3;margin:0 0 6px;color:var(--h)}h3 .n{display:none}
+.photos{padding-block:44px 0;gap:24px}figure{margin:0}figure img{width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:6px}figcaption{font-size:15px;color:var(--mut);margin-top:8px}
+.specs{padding-block:48px 0}h2{font-size:28px;line-height:1.15;color:var(--h);margin:0 0 16px}
+table{width:100%;border-collapse:collapse}th,td{text-align:left;vertical-align:top;padding:11px 0;border-top:1px solid var(--rule)}th{width:190px;padding-right:20px;font-weight:600}
+.boxrow{padding-block:40px 48px;gap:24px}.box{background:var(--soft);border-radius:6px;padding:22px 24px}h4{margin:0 0 6px;font-size:18px;color:var(--h)}.box ul{margin:0;padding-left:20px}.box li{margin:4px 0}
+footer .ask{font-size:19px;color:var(--ink);margin-bottom:14px}footer{padding-block:20px 36px;color:var(--mut);font-size:15px;border-top:1px solid var(--rule)}
+@media(max-width:600px){tr{display:block;border-top:1px solid var(--rule);padding:12px 0}th,td{display:block;width:auto;padding:0;border:0}}
+</style></head><body><main>
+
+
+<section>
+  <div class="band">
+    <p class="kicker">Video and save unit for the PC Engine</p>
+    <h1><svg class="mark" viewBox="-0.2 -0.2 8.2 5" aria-hidden="true"><polyline points="0,4.6 1.6,4.6 1.6,2.6 2.6,2.6 2.6,4.6 3.6,4.6 3.6,0 4.2,0 4.2,4.6 5.2,4.6 5.2,2.6 6.2,2.6 6.2,4.6 7.8,4.6"/></svg><span><span class="ce">P</span>a<span class="ce">CE</span>maker</span></h1>
+    <p class="tagline">HDMI and RGB built from the console’s own pixels, plus save memory that needs no battery.</p>
+    <a class="pdf" href="PaCEmaker.pdf">Product sheet (PDF)</a>
+  </div>
+
+  <img class="hero" src="pce.jpg" alt="PaCEmaker on a PC Engine with Bomberman '93 in the HuCard slot">
+
+  <div class="body1">
+    <p class="intro">
+      PaCEmaker plugs into the expansion port on the back of a PC Engine or a
+      Core Grafx II. Rather than cleaning up the console’s analog video, it reads every
+      pixel digitally as the console draws it and builds the picture again: sharp HDMI for a
+      modern TV, and clean analog RGB for a CRT or a scaler. It also brings backup RAM to
+      HuCard-only consoles. Nothing on the console is opened or changed.
+    </p>
+
+    <div class="features">
+      <div class="feature">
+        <h3><span class="n">01</span>HDMI without the wait</h3>
+        <p>480p, 1080p, or the console’s native 240p for your own scaler. There is no frame
+        buffer: the picture is locked to the console and follows it a few scan lines behind.
+        Colours as the console showed them, or the raw RGB values.</p>
+      </div>
+      <div class="feature">
+        <h3><span class="n">02</span>Clean analog RGB</h3>
+        <p>A buffered RGB output on a Mega Drive 2 style mini-DIN-9, locked line by line to the
+        console. Sync, level and filter are adjustable. Use it alongside HDMI.</p>
+      </div>
+      <div class="feature">
+        <h3><span class="n">03</span>Saves that stay</h3>
+        <p>Fifteen backup RAM boxes in F-RAM: nothing to replace, nothing to lose when the
+        power goes. Name the boxes, see each save by name, copy and clear them from the menu.
+        The Tennokoe Bank HuCard sees it too.</p>
+      </div>
+      <div class="feature">
+        <h3><span class="n">04</span>A menu on your screen</h3>
+        <p>An on-screen menu on both HDMI and analog RGB, run with the console’s own controller,
+        three buttons on the unit or your TV remote over HDMI-CEC. Settings are kept until you change them.</p>
+      </div>
+      <div class="feature">
+        <h3><span class="n">05</span>Console sound, both ways</h3>
+        <p>The console’s audio goes out over HDMI, with volume and mute, and on the RGB connector
+        for analog setups.</p>
+      </div>
+      <div class="feature">
+        <h3><span class="n">06</span>One adapter</h3>
+        <p>The console’s own power adapter plugs into the unit and powers both. The console’s
+        own power jack is covered by the case, so only one adapter can be plugged in.</p>
+      </div>
+    </div>
+  </div>
+
+  
+</section>
+
+
+<section>
+  
+
+  <div class="photos">
+    <figure>
+      <img src="ted.jpg" alt="PaCEmaker on a PC Engine with a Turbo EverDrive in the HuCard slot" style="object-position:55% 55%">
+      <figcaption>With a Turbo EverDrive in the HuCard slot: the flash cart and the unit work together.</figcaption>
+    </figure>
+    <figure>
+      <img src="cg2.jpg" alt="PaCEmaker on a PC Engine Core Grafx II with Bomberman '93" style="object-position:50% 50%">
+      <figcaption>The same unit and case on a Core Grafx II.</figcaption>
+    </figure>
+  </div>
+
+  <div class="specs">
+    <h2>At a glance</h2>
+    <table>
+      <tr><th scope="row">Consoles</th><td>Tested on the PC Engine (white) and the PC Engine Core Grafx II.
+        Not tested on the Core Grafx or the TurboGrafx-16, but it will hopefully work there too.</td></tr>
+      <tr><th scope="row">Connection</th><td>Rear expansion port. External case, no modification to the console.</td></tr>
+      <tr><th scope="row">HDMI video</th><td>480p, 1080p or native 240p, selectable at run time. Pixels taken from
+        the console’s digital bus; colours from its palette.</td></tr>
+      <tr><th scope="row">HDMI audio</th><td>Console sound, digitised. Volume low / normal / loud, mute.</td></tr>
+      <tr><th scope="row">Analog output</th><td>RGB with sync and console audio on a mini-DIN-9 (Mega Drive 2
+        pinout), buffered video amplifier, line-locked to the console.</td></tr>
+      <tr><th scope="row">Picture settings</th><td>HDMI resolution; palette ORIGINAL (measured console colours)
+        or RGB (raw); analog sync, level and filter; built-in test picture and HDMI test tone.</td></tr>
+      <tr><th scope="row">Backup RAM</th><td>15 boxes of 2 KiB, non-volatile F-RAM, no battery. Boxes named,
+        saves listed by name, copy and clear from the menu.</td></tr>
+      <tr><th scope="row">Added delay</th><td>No frame buffer. HDMI: a few scan lines, under 2 ms by design
+        (one frame is 16.7 ms). Analog RGB: under a microsecond. Your display’s own processing
+        comes on top.</td></tr>
+      <tr><th scope="row">Control</th><td>On-screen menu on HDMI and analog RGB, from the controller (hold RUN and up; works in most games, can be turned off), three buttons on the unit or a TV remote over HDMI-CEC. Status lamp in green, amber and red.</td></tr>
+      <tr><th scope="row">Power</th><td>DC jack for the console’s adapter; feeds the unit and the console.</td></tr>
+      <tr><th scope="row">Updates</th><td>Firmware updated from a HuCard image, for example run from a Turbo EverDrive.</td></tr>
+      <tr><th scope="row">Inside</th><td>Lattice ECP5 FPGA, ADV7513 HDMI transmitter, THS8136 video DAC, Si5351 clock generator,
+        PCM1808 audio converter, THS7374 video amplifier.</td></tr>
+    </table>
+  </div>
+
+  <div class="boxrow">
+    <div class="box">
+      <h4>Why from the pixel bus?</h4>
+      <p>The PC Engine’s analog RGB is made by simple circuits inside the console, and every
+      console makes it a little differently. PaCEmaker reads the pixel values on the expansion
+      port before they become analog, so the picture does not depend on the console’s analog circuits and is as sharp as the display allows.</p>
+    </div>
+    <div class="box">
+      <h4>With a Turbo EverDrive</h4>
+      <ul>
+        <li>Plays alongside a Turbo EverDrive 2.x in the HuCard slot.</li>
+        <li>On some PC Engine and Core Grafx II consoles the cart’s fast SD read can damage
+          loaded games. A TEOS build that reads more slowly fixes it:
+          <a href="https://github.com/tltx/teos">github.com/tltx/teos</a></li>
+        <li>Not tested with the newer Turbo EverDrive Core and Pro, but hopefully they work too.</li>
+        <li>Built to support the Pro’s stereo CD audio, on HDMI and analog (not tested yet). Turn
+          backup RAM off in the menu if the cart handles saves itself.</li>
+      </ul>
+    </div>
+  </div>
+
+  
+</section>
+
+</main>
+<footer><p class="ask"><b>Questions or interested in one?</b> Email <a href="mailto:pacemaker@mima.x.se"><b>pacemaker@mima.x.se</b></a></p>Specifications describe the current hardware revision and may change.</footer></body></html>
